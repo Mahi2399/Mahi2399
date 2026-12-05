@@ -1,32 +1,104 @@
-## Hi, I'm Mahi 👋
+<p align="center">
+  <img src="banner.svg" alt="Md. Ridwanul Kabir Mahi: Data Analytics Portfolio" width="100%" />
+</p>
 
-**Md. Ridwanul Kabir Mahi**: aspiring data and business analyst based in Dhaka, Bangladesh.
+<p align="center">
+  <a href="https://github.com/Mahi2399">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00F0FF&center=true&vCenter=true&width=720&lines=Turning+raw+data+into+decisions+%E2%9A%A1;Excel+%7C+Power+Query+%7C+Power+Pivot+%7C+DAX;SQL+%7C+Power+BI+%7C+Python;BBA+(MIS)+%40+BRAC+University;Next+stop%3A+Master's+in+Business+Analytics+%F0%9F%9A%80" alt="Typing SVG" />
+  </a>
+</p>
 
-- 🎓 BBA in **Management Information Systems (MIS)** from **BRAC University**
-- 📊 Currently taking the **AI Native Data Analytics** course at [OSTAD](https://ostad.app/en) (Excel, Power Query, Power Pivot and DAX, SQL, Power BI)
-- 🎯 Aiming for a Master's in **Business Analytics**
-- 💡 Interested in turning raw business data into clear, decision-ready dashboards
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Mahi2399&label=PROFILE+VIEWS&color=7b61ff&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/badge/Location-Dhaka%2C_Bangladesh-0b1030?style=for-the-badge&logo=googlemaps&logoColor=ff2bd6" alt="Location" />
+  <img src="https://img.shields.io/badge/Open_to-Analyst_roles-0b1030?style=for-the-badge&logo=target&logoColor=00f0ff" alt="Open to analyst roles" />
+</p>
 
-### 🛠️ Tools
+---
 
-![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=flat&logo=microsoft-excel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+### `> whoami`
 
-**Excel:** advanced formulas · PivotTables · Power Query · Power Pivot · DAX · dashboards · what-if analysis
-**SQL:** joins · aggregation · `GROUP BY`/`HAVING` · subqueries · relational schema design
-**Power BI:** data cleaning · data modelling · DAX measures · interactive reports
+```yaml
+name:       Md. Ridwanul Kabir Mahi
+role:       Aspiring Data & Business Analyst
+education:  BBA in Management Information Systems (MIS), BRAC University
+learning:   AI Native Data Analytics @ OSTAD (Excel · Power Query · Power Pivot · DAX · SQL · Power BI)
+goal:       Master's in Business Analytics
+motto:      "Data → Insight → Decision"
+```
 
-### 📂 Featured projects
+### `> tech_stack --list`
 
-| Project | What it shows | Tools |
-|---------|---------------|-------|
-| [**HR Analytics Dashboard**](https://github.com/Mahi2399/hr-analytics-dashboard-excel) | Workforce KPIs, satisfaction, salary and hiring trends for 1,470 employees | Excel |
-| [**Business Performance Dashboard**](https://github.com/Mahi2399/excel-business-dashboard-power-pivot) | Star-schema data model with sales, cost, profit and margin measures | Power Pivot · DAX |
-| [**Power BI Sales Dashboard**](https://github.com/Mahi2399/powerbi-sales-dashboard) | End-to-end process: Power Query cleaning, modelling, DAX and an interactive report | Power BI |
-| [**RFL Group Database**](https://github.com/Mahi2399/rfl-group-database-sql) | 20-table manufacturing database with 10 analysis queries (sales, production cost, quality control) | SQL |
-| [**SQL Sales Analysis**](https://github.com/Mahi2399/sql-sales-analysis) | Database design plus joins, aggregation, `HAVING` and subqueries | MySQL |
-| [**Excel Data Analysis Fundamentals**](https://github.com/Mahi2399/excel-data-analysis-fundamentals) | Five projects, from formulas to Power Query pipelines | Excel |
-| [**Breast Cancer Diagnostic**](https://github.com/Mahi2399/Breast_Cancer_Diagnostic.ipynb) | Classification on the Wisconsin diagnostic dataset | Python · Jupyter |
+<p align="center">
+  <img src="https://img.shields.io/badge/Excel-0b1030?style=for-the-badge&logo=microsoftexcel&logoColor=00f0ff" alt="Excel" />
+  <img src="https://img.shields.io/badge/Power_Query-0b1030?style=for-the-badge&logo=powerbi&logoColor=00f0ff" alt="Power Query" />
+  <img src="https://img.shields.io/badge/Power_Pivot_%26_DAX-0b1030?style=for-the-badge&logo=microsoftexcel&logoColor=7b61ff" alt="Power Pivot and DAX" />
+  <img src="https://img.shields.io/badge/Power_BI-0b1030?style=for-the-badge&logo=powerbi&logoColor=F2C811" alt="Power BI" />
+  <br/>
+  <img src="https://img.shields.io/badge/MySQL-0b1030?style=for-the-badge&logo=mysql&logoColor=00f0ff" alt="MySQL" />
+  <img src="https://img.shields.io/badge/SQL_Server-0b1030?style=for-the-badge&logo=databricks&logoColor=ff2bd6" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/Python-0b1030?style=for-the-badge&logo=python&logoColor=7b61ff" alt="Python" />
+  <img src="https://img.shields.io/badge/scikit--learn-0b1030?style=for-the-badge&logo=scikitlearn&logoColor=ff2bd6" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/Jupyter-0b1030?style=for-the-badge&logo=jupyter&logoColor=F37626" alt="Jupyter" />
+</p>
+
+### `> projects --featured`
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Mahi2399/hr-analytics-dashboard-excel"><img src="https://raw.githubusercontent.com/Mahi2399/hr-analytics-dashboard-excel/main/images/hr-dashboard.png" alt="HR Analytics Dashboard" /></a>
+<h4>⚡ <a href="https://github.com/Mahi2399/hr-analytics-dashboard-excel">HR Analytics Dashboard</a></h4>
+Workforce KPIs, satisfaction, salary and hiring trends for <b>1,470 employees</b>.<br/>
+<code>Excel</code> <code>PivotTables</code> <code>Dashboard design</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Mahi2399/powerbi-sales-dashboard"><img src="https://raw.githubusercontent.com/Mahi2399/powerbi-sales-dashboard/main/images/dashboard.png" alt="Power BI Sales Dashboard" /></a>
+<h4>⚡ <a href="https://github.com/Mahi2399/powerbi-sales-dashboard">Power BI Sales Dashboard</a></h4>
+End-to-end: Power Query cleaning → data model → DAX → interactive report (<b>BDT 949K</b> in sales analysed).<br/>
+<code>Power BI</code> <code>Power Query</code> <code>DAX</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Mahi2399/excel-business-dashboard-power-pivot"><img src="https://raw.githubusercontent.com/Mahi2399/excel-business-dashboard-power-pivot/main/images/dashboard.png" alt="Business Performance Dashboard" /></a>
+<h4>⚡ <a href="https://github.com/Mahi2399/excel-business-dashboard-power-pivot">Business Performance Dashboard</a></h4>
+Star-schema data model with sales, cost, profit and <b>34.7% margin</b> measures and slicers.<br/>
+<code>Power Pivot</code> <code>DAX</code> <code>Data modelling</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Mahi2399/rfl-group-database-sql"><img src="https://raw.githubusercontent.com/Mahi2399/rfl-group-database-sql/main/images/banner.svg" alt="RFL Group Database" /></a>
+<h4>⚡ <a href="https://github.com/Mahi2399/rfl-group-database-sql">RFL Group Database</a></h4>
+<b>20-table</b> manufacturing database with 10 analysis queries: production cost, quality control, supplier risk.<br/>
+<code>SQL</code> <code>ERD</code> <code>Relational design</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Mahi2399/sql-sales-analysis"><img src="https://raw.githubusercontent.com/Mahi2399/sql-sales-analysis/main/images/product-sales.png" alt="SQL Sales Analysis" /></a>
+<h4>⚡ <a href="https://github.com/Mahi2399/sql-sales-analysis">SQL Sales Analysis</a></h4>
+Database design plus joins, <code>GROUP BY</code>/<code>HAVING</code> and subqueries.<br/>
+<code>MySQL</code> <code>Joins</code> <code>Subqueries</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Mahi2399/Breast_Cancer_Diagnostic.ipynb"><img src="https://raw.githubusercontent.com/Mahi2399/Breast_Cancer_Diagnostic.ipynb/main/images/banner.svg" alt="Breast Cancer Diagnosis" /></a>
+<h4>⚡ <a href="https://github.com/Mahi2399/Breast_Cancer_Diagnostic.ipynb">Breast Cancer Diagnosis (ML)</a></h4>
+7 classifiers compared; SVM and tuned ensembles reach <b>97.4% accuracy</b>.<br/>
+<code>Python</code> <code>scikit-learn</code> <code>XGBoost</code>
+</td>
+</tr>
+</table>
+
+<p align="center">
+  ➕ <a href="https://github.com/Mahi2399/excel-data-analysis-fundamentals"><b>Excel Data Analysis Fundamentals</b></a>: five projects, from business formulas to Power Query pipelines
+</p>
+
+### `> activity --graph`
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mahi2399&bg_color=05060f&color=00f0ff&line=ff2bd6&point=7b61ff&area=true&area_color=7b61ff&hide_border=true&custom_title=Contribution%20activity" alt="Contribution graph" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f0ff,50:7b61ff,100:ff2bd6&height=110&section=footer" width="100%" alt="footer" />
+</p>
