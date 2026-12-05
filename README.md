@@ -47,7 +47,7 @@ motto:      "Data → Insight → Decision"
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Mahi2399/hr-analytics-dashboard-excel"><img src="https://raw.githubusercontent.com/Mahi2399/hr-analytics-dashboard-excel/main/images/hr-dashboard.png" alt="HR Analytics Dashboard" /></a>
+<a href="https://github.com/Mahi2399/hr-analytics-dashboard-excel"><img src="https://raw.githubusercontent.com/Mahi2399/hr-analytics-dashboard-excel/main/images/hr-dashboard-preview.png" alt="HR Analytics Dashboard" /></a>
 <h4>⚡ <a href="https://github.com/Mahi2399/hr-analytics-dashboard-excel">HR Analytics Dashboard</a></h4>
 Workforce KPIs, satisfaction, salary and hiring trends for <b>1,470 employees</b>.<br/>
 <code>Excel</code> <code>PivotTables</code> <code>Dashboard design</code>
