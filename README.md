@@ -75,7 +75,7 @@ Star-schema data model with sales, cost, profit and <b>34.7% margin</b> measures
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Mahi2399/sql-sales-analysis"><img src="https://raw.githubusercontent.com/Mahi2399/sql-sales-analysis/main/images/product-sales.png" alt="SQL Sales Analysis" /></a>
+<a href="https://github.com/Mahi2399/sql-sales-analysis"><img src="https://raw.githubusercontent.com/Mahi2399/sql-sales-analysis/main/images/banner.svg" alt="SQL Sales Analysis" /></a>
 <h4>⚡ <a href="https://github.com/Mahi2399/sql-sales-analysis">SQL Sales Analysis</a></h4>
 Database design plus joins, <code>GROUP BY</code>/<code>HAVING</code> and subqueries.<br/>
 <code>MySQL</code> <code>Joins</code> <code>Subqueries</code>
