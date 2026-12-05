@@ -26,6 +26,7 @@
 | [**HR Analytics Dashboard**](https://github.com/Mahi2399/hr-analytics-dashboard-excel) | Workforce KPIs, satisfaction, salary and hiring trends for 1,470 employees | Excel |
 | [**Business Performance Dashboard**](https://github.com/Mahi2399/excel-business-dashboard-power-pivot) | Star-schema data model with sales, cost, profit and margin measures | Power Pivot · DAX |
 | [**Power BI Sales Dashboard**](https://github.com/Mahi2399/powerbi-sales-dashboard) | End-to-end process: Power Query cleaning, modelling, DAX and an interactive report | Power BI |
+| [**RFL Group Database**](https://github.com/Mahi2399/rfl-group-database-sql) | 20-table manufacturing database with 10 analysis queries (sales, production cost, quality control) | SQL |
 | [**SQL Sales Analysis**](https://github.com/Mahi2399/sql-sales-analysis) | Database design plus joins, aggregation, `HAVING` and subqueries | MySQL |
 | [**Excel Data Analysis Fundamentals**](https://github.com/Mahi2399/excel-data-analysis-fundamentals) | Five projects, from formulas to Power Query pipelines | Excel |
 | [**Breast Cancer Diagnostic**](https://github.com/Mahi2399/Breast_Cancer_Diagnostic.ipynb) | Classification on the Wisconsin diagnostic dataset | Python · Jupyter |
