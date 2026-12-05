@@ -93,12 +93,6 @@ Database design plus joins, <code>GROUP BY</code>/<code>HAVING</code> and subque
   ➕ <a href="https://github.com/Mahi2399/excel-data-analysis-fundamentals"><b>Excel Data Analysis Fundamentals</b></a>: five projects, from business formulas to Power Query pipelines
 </p>
 
-### `> activity --graph`
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mahi2399&bg_color=05060f&color=00f0ff&line=ff2bd6&point=7b61ff&area=true&area_color=7b61ff&hide_border=true&custom_title=Contribution%20activity" alt="Contribution graph" width="100%" />
-</p>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f0ff,50:7b61ff,100:ff2bd6&height=110&section=footer" width="100%" alt="footer" />
 </p>
