@@ -46,6 +46,14 @@ motto:      "Data → Insight → Decision"
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/Mahi2399/powerbi-beverage-hr-dashboards"><img src="https://raw.githubusercontent.com/Mahi2399/powerbi-beverage-hr-dashboards/main/images/beverage-sales-dashboard.jpg" alt="Power BI Beverage Sales and HR Analytics Dashboards" /></a>
+<h4>⚡ <a href="https://github.com/Mahi2399/powerbi-beverage-hr-dashboards">Power BI: Beverage Sales &amp; HR Analytics Dashboards</a></h4>
+Two interactive reports: <b>8.20M</b> beverage revenue by brand, division and month, and HR attrition for <b>1,470 employees</b> (<b>16.12%</b> termination rate). Star-schema model, SUMX/CALCULATE/DIVIDE measures, slicers and drill-down.<br/>
+<code>Power BI</code> <code>DAX</code> <code>Data modelling</code> <code>Power Query</code>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Mahi2399/hr-analytics-dashboard-excel"><img src="https://raw.githubusercontent.com/Mahi2399/hr-analytics-dashboard-excel/main/images/hr-dashboard-preview.png" alt="HR Analytics Dashboard" /></a>
 <h4>⚡ <a href="https://github.com/Mahi2399/hr-analytics-dashboard-excel">HR Analytics Dashboard</a></h4>
